@@ -4,3 +4,22 @@
 
 /* NTT DATA logo in the Resolver project visual */
 .mock-content{display:flex;align-items:center;justify-content:center;background:#fff;min-width:0}.resolver-logo{display:block;width:88%;max-width:300px;height:auto;object-fit:contain}
+
+
+/* AI implementation case studies — uses the existing navy, white and soft-grey design system */
+.ai-case-studies-section{background:#fff}
+.case-study-list{display:grid;gap:20px}
+.case-study-card{background:#fff;border:1px solid #e1e8ed}
+.case-study-top{display:flex;justify-content:space-between;gap:15px;padding:15px 22px;border-bottom:1px solid #e8edf1;font:700 9px Manrope,sans-serif;letter-spacing:1.4px;color:#708496}
+.case-study-body{padding:27px 30px 29px}
+.case-study-heading{padding-bottom:20px;border-bottom:1px solid #e8edf1;margin-bottom:21px}
+.case-study-heading h3{font:700 24px/1.3 Manrope,sans-serif;color:var(--navy);letter-spacing:-.6px;margin:0 0 7px}
+.case-study-heading p{font-size:13px;color:var(--muted);margin:0}
+.case-study-columns{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.case-study-card h4{font:700 9px Manrope,sans-serif;letter-spacing:1.4px;color:#68849a;margin:0 0 9px}
+.case-study-columns p,.case-study-columns ul,.case-study-approach ol,.case-study-footer p{font-size:12px;line-height:1.8;color:#5d7182;margin:0}
+.case-study-columns ul,.case-study-approach ol{padding-left:17px}
+.case-study-columns li,.case-study-approach li{padding:2px 0}
+.case-study-approach{margin-top:22px;padding:18px 20px;background:var(--soft);border:1px solid #e7edf1}
+.case-study-footer{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:20px;padding-top:18px;border-top:1px solid #e5ebef}
+@media(max-width:640px){.case-study-top{flex-direction:column;gap:5px;padding:13px 17px}.case-study-body{padding:22px 18px}.case-study-heading h3{font-size:20px}.case-study-columns,.case-study-footer{grid-template-columns:1fr;gap:19px}.case-study-approach{padding:16px}}
